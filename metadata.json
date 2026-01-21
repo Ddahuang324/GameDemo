@@ -1,0 +1,5 @@
+{
+  "name": "Generative Kingdoms Map",
+  "description": "A 3D low-poly strategy map demo featuring 3 kingdoms with towns, castles, and villages, built with React Three Fiber.",
+  "requestFramePermissions": []
+}
